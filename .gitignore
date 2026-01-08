@@ -1,0 +1,22 @@
+# Lixos do Python
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+wheels/
+*.egg-info
+venv/
+env/
+.venv
+
+# Variáveis de Ambiente
+.env
+
+# Banco de Dados e Docker
+postgres_data/
+*.db
+*.sqlite3
+
+# Logs
+*.log
